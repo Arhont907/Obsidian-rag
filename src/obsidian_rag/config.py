@@ -7,7 +7,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-DOCUMENT_DIR = Path("/home/yaroslav/Documents/Obsidian Library/3. Resourses")
+DOCUMENT_DIR = Path("/home/yaroslav/Documents/Obsidian Library/3. Resourses/0. Атомы")
 DATA_DIR = Path("src/data")
 
 EMBEDDING_MODEL = "gemini-embedding-001"
